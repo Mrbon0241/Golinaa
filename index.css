@@ -1,0 +1,287 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+/* main nav stying*/
+.main{
+    background-color: #12395f ;
+    position: sticky;
+    top: 0px;
+    z-index: 99;
+}
+.nav_parent{
+    background-color: #12395f;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    width: 86%;
+    margin: auto;
+    padding: 0.3rem 0rem;
+}
+.nav_parent span{
+    color:yellow;
+    font-family: "Dancing Script", cursive;
+  font-optical-sizing: auto;
+  font-weight: weight;
+  font-style: normal;
+}
+.nav_parent li{
+    padding: 0.6rem 1rem 0.6rem 1rem;
+}
+.nav_list{
+     display: flex;
+    list-style: none;
+    justify-content: space-between;
+    flex: 1 1 26rem;
+}
+
+.nav_parent h2{
+    flex: 0.3 0.5 ;
+    color: white;
+
+}
+.humburger{
+    color: white;
+    font-size: 20px;
+    display: none;
+} 
+.mon ul{
+    display: flex;
+    list-style: none;
+    gap: 50px;
+    margin: auto;
+}
+a{
+    color: white;
+    text-decoration: none;
+}
+
+.active{
+      background-color:blue ;
+    border-radius: 5px;
+}
+/*stying the main landing page */
+
+.vids{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    text-align: center;
+    color:white;
+    font-style: oblique;
+    position: relative;
+    overflow: hidden;
+    min-height: 60vh;
+}
+.saky{
+    position: absolute;
+    top: 0;
+    left: 0;
+    min-width: 100%;
+    min-height: 100%;
+    z-index: -1;
+}
+.nana{
+    font-size: 100px;
+    background: linear-gradient(rgba(0, 0, 0, 0.418), transparent),rgba(255, 255, 255, 0.033);
+    font-family: 
+  font-family: "Roboto Condensed", sans-serif;
+  font-optical-sizing: auto;
+  font-weight: <weight>;
+  font-style: normal;
+};
+.child_box2{
+    display: flex;
+}
+.anoda{
+    min-height: 20vh;
+    background-color: #12395f; 
+    width: 80%;
+    margin: auto;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 300px;
+    font-size: 30px;
+    color: white;
+    list-style: none;
+    border-radius: 100%;
+    font-family: "Roboto Condensed", sans-serif;
+}
+ 
+.num1{
+    color: #12395f;
+    padding-left: 8rem;
+    padding-top: 4rem;
+}
+/* styling Card*/
+.parent{
+    width: 86%;
+    margin: auto;
+    min-height: 60vh;
+    display: flex;
+    gap: 0.35rem;
+    justify-content: center;
+    align-items: center;
+}
+.card
+{
+    height: 200px;
+    background-color:  #12395f;
+    flex: 1 1 15rem;
+    box-shadow: 2px 2px 2px rgba(0, 0, 0, 0.535);
+    border-radius: 2px;
+    transition: transform 0.5s ease;
+    h1{
+        height: 50px;
+        display: flex;
+        justify-content: center;
+        align-items: center;
+        background-color:whitesmoke;
+        color: #03a9f4;
+    }
+    p
+    {
+        color: white;
+        padding-bottom: 0.5rem;
+    }
+    }
+    .card h3
+    {
+        display: flex;
+        justify-content: center;
+        padding-top: 0.5rem;
+        color:lightgoldenrodyellow ;
+    }
+    .two{ color: lightgoldenrodyellow;}
+    div
+    {  
+        padding: 1rem;
+    }   
+.card:hover{
+    transform: scale(1.01);
+} 
+/*stying the Footer page*/
+.footer_container{
+ background-color:#12395f ;
+    color: white;
+    box-shadow: -1px -1px 1px rgba(255, 255, 255, 0.059);
+    padding: 1.5rem 0rem;
+}
+.footer_child{
+ width: 86%;
+    margin: auto;
+    min-height: 40vh;
+}
+.footer_box1{
+     display: flex;
+    min-height: 30vh; 
+    justify-content: space-between;
+}
+.half1 span{
+      color:yellow;
+    font-family: "Dancing Script", cursive;
+  font-optical-sizing: auto;
+  font-weight: weight;
+  font-style: normal;
+}
+.half1 p{
+     font-size: 12px;
+    padding: 1.5rem 0rem 2rem 0rem ;
+    line-height: 30px;
+}
+.half2 ul{
+    list-style: none;
+    padding: 1rem;
+    font-size: 17px;
+
+}
+.footer_box2 h2{
+    padding: 1rem;
+}
+
+/*Css design for smaller devices*/
+@media (max-width:1021px){
+    .land_child img{
+        left: 50%;
+    }
+  
+}
+@media (max-width:800px){
+    .land_child img{
+        left: 50%;
+        position: static;
+        width: 100%;
+    }
+    .new{
+        width: 100%;
+        padding: 2rem 4rem;
+    }
+
+    .land_child{
+        flex-wrap: wrap;
+        padding-right: 0rem;
+       
+    }
+    .land_text{
+        width: 100%;
+        padding: 0;
+        h2{
+            font-size: 60px;
+        }
+        button{
+            font-size: 16px;
+        }
+    }
+    .land_text p{
+    font-size: 14px;
+   
+    }
+    .circle{
+        display: none;
+    }
+
+}
+@media (max-width:420px){
+    .nav_parent{
+        flex-wrap: wrap;
+        a{
+            font-size: 12px;
+        }
+    }
+    .land_text {
+      width: 100%;
+    }
+    .new{
+        padding: 2rem 0.5rem;
+    }
+    .footer_box1{
+        flex-wrap: wrap;
+        .half1{
+            width: 100%;
+        }
+    }
+    .humburger{
+        display: block;
+        font-size: 30px;
+    }
+    .nav_list{
+        width: 100%;
+        flex-direction: column;
+        padding-top: 0.5rem;
+        display: none;
+    }
+    .nav_list.open{
+        display: flex;
+    }
+    .nav_parent h2{
+        flex :1 1 5rem;
+    }
+}
+ 
+
+    
+
+
+

@@ -1,0 +1,54 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+/*Contact stying*/
+.contact_main{
+    display: flex;
+    justify-content: space-between;
+    width: 86%;
+    color: white;
+}
+.parent{
+    background-image: url("NAM12.jpg");
+    min-height: 70vh;
+    background-size: cover;
+    width: 70%;  
+}
+.orange{
+    align-items: center;
+    text-align: center;
+    padding-top: 2rem;
+    p{
+        padding-top: 1rem;
+        padding-bottom: 1rem;
+    }
+}
+.mango{
+    display: flex;
+    flex-direction: column;
+    width: 30%;
+    text-align: center;
+    align-items: center;
+    margin: auto;
+    gap: 20px;
+}
+.one{
+    padding: 1rem;
+}
+.three{
+    padding: 2rem;
+}
+.parent_two{
+    color: darkblue;
+    margin: auto;
+    h2{
+        padding-bottom: 2rem;
+    }
+}
+.kwa{
+    margin-top: 30px;
+    border-radius: 10px;
+    padding: 0.5rem;
+}

@@ -1,0 +1,26 @@
+*{
+    margin: o;
+    padding: o;
+    box-sizing: border-box;
+}
+/*About Us main page stying*/
+.about_one{
+    display: flex;
+    justify-content: space-between;
+    min-height: 70vh;
+    align-items: center;
+    text-align: center;
+    margin: auto;
+    width: 86%;
+}
+.sompa{
+    width: 60%;
+}
+.dompa{
+    width: 50%;
+    font-size: 20px;
+    font-style:italic ;
+    p{
+        padding: 1rem;
+    }
+}
